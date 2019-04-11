@@ -1,1 +1,1 @@
-<p>I am sorry for the inconvenience.</p>
+This wiki is under revision and should be available by 15th April 2019.
